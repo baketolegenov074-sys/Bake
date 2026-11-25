@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from lib/l10n/app_de.arb. Do not edit. -->
+<resources>
+    <string name="native_home_notifications">Benachrichtigungen</string>
+    <string name="native_home_profile">Profil</string>
+    <string name="native_home_menu">Menü</string>
+    <string name="native_home_ready">Startklar?</string>
+    <string name="native_home_navigate">Navigieren</string>
+    <string name="native_home_parking">Parkplatz</string>
+    <string name="native_home_activity">Aktivität</string>
+    <string name="native_home_events">Ereignisse</string>
+    <string name="native_home_saved_places">Gespeicherte Orte</string>
+    <string name="native_home_my_location">Mein Standort</string>
+</resources>

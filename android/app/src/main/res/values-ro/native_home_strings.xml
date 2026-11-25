@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from lib/l10n/app_ro.arb. Do not edit. -->
+<resources>
+    <string name="native_home_notifications">Notificări</string>
+    <string name="native_home_profile">Profil</string>
+    <string name="native_home_menu">Meniu</string>
+    <string name="native_home_ready">Gata de drum?</string>
+    <string name="native_home_navigate">Navigare</string>
+    <string name="native_home_parking">Parcare</string>
+    <string name="native_home_activity">Activitate</string>
+    <string name="native_home_events">Evenimente</string>
+    <string name="native_home_saved_places">Locuri salvate</string>
+    <string name="native_home_my_location">Locația mea</string>
+</resources>

@@ -1,0 +1,754 @@
+{
+  "@@locale": "en",
+  "searchHint": "Where do you want to go?",
+  "calculatingRoute": "Calculating route…",
+  "routeNotFoundTitle": "Route not found",
+  "noRouteFound": "No route found. Check your connection.",
+  "acquiringGps": "Acquiring GPS…",
+  "graphhopperServerNotConfigured": "GraphHopper server not configured — using OSRM",
+  "graphhopperApiKeyNotConfigured": "GraphHopper API key not configured — using OSRM",
+  "openrouteApiKeyNotConfigured": "OpenRouteService API key not configured — using OSRM",
+  "chooseRoute": "Choose route",
+  "cancel": "Cancel",
+  "startNavigation": "Start navigation",
+  "fastestRoute": "Fastest",
+  "now": "Now",
+  "history": "History",
+  "clearHistory": "Clear",
+  "selectedPosition": "Selected position",
+  "bottomBarNotifications": "Notifications",
+  "bottomBarProfile": "Profile",
+  "bottomBarMenu": "Menu",
+  "homeGoodMorning": "Good morning",
+  "homeGoodAfternoon": "Good afternoon",
+  "homeGoodEvening": "Good evening",
+  "homeReadyToGo": "Ready to go?",
+  "homeNavigate": "Navigate",
+  "homeParking": "Parking",
+  "homeActivity": "Activity",
+  "homeEvents": "Events",
+  "homeSavedPlaces": "Saved places",
+  "notificationsTitle": "Notifications",
+  "notificationsEmpty": "No notifications yet",
+  "notificationsEmptyBody": "Zaps and reactions to your road reports will appear here.",
+  "notificationsLoginRequired": "Connect your Nostr profile",
+  "notificationsLoginRequiredBody": "Sign in with Amber or nsec to receive notifications from other users.",
+  "settingsTitle": "Settings",
+  "sectionTheme": "Theme",
+  "sectionMap": "Map",
+  "sectionNavigationAppearance": "Navigation appearance",
+  "speedometerStyleLabel": "Speedometer",
+  "speedometerClassic": "Classic (default)",
+  "speedometerDigital": "Digital",
+  "speedometerAnalog": "Analog",
+  "speedometerSport": "Sport",
+  "speedometerMinimal": "Minimal",
+  "movementCursorStyleLabel": "Movement cursor",
+  "cursorVehicleLabel": "Vehicle",
+  "cursorColorLabel": "Colour",
+  "cursorStandard": "Standard (default)",
+  "cursorFormula1": "Formula 1",
+  "cursorSuv": "SUV",
+  "cursorRacing": "Racing car",
+  "cursorElectric": "Electric car",
+  "cursorCity": "City car",
+  "cursorClassic500": "Classic Fiat 500",
+  "cursorColorViolet": "Violet",
+  "cursorColorIndigo": "Indigo",
+  "cursorColorBlue": "Blue",
+  "cursorColorGreen": "Green",
+  "cursorColorYellow": "Yellow",
+  "cursorColorOrange": "Orange",
+  "cursorColorRed": "Red",
+  "sectionInfo": "Info",
+  "sectionLanguage": "Language",
+  "themeLightNostr": "Light · Nostr Violet",
+  "themeLightBitcoin": "Light · Bitcoin Orange",
+  "themeDarkNostr": "Dark · Nostr Violet",
+  "themeDarkBitcoin": "Dark · Bitcoin Orange",
+  "langSystem": "System default",
+  "keepScreenOn": "Keep screen on",
+  "keepScreenOnDescription": "Prevents sleep during navigation",
+  "keepScreenOnAlways": "Keep screen on outside navigation too",
+  "keepScreenOnAlwaysDescription": "Also applies while browsing the map without an active route",
+  "minBrightness": "Minimum screen brightness",
+  "minBrightnessDescription": "Stops the screen dimming below this level while the app is open — useful on OLED screens that dim further than the map stays readable at",
+  "minBrightnessOff": "Off",
+  "showAltitude": "Show altitude",
+  "showAltitudeDescription": "A small real-time elevation readout near the map controls",
+  "sectionRoadOverlays": "Road element overlays",
+  "showCrosswalks": "Pedestrian crossings",
+  "showCrosswalksDescription": "Shows OSM-mapped pedestrian crossings on the map",
+  "showTrafficLights": "Traffic lights",
+  "showTrafficLightsDescription": "Shows OSM-mapped traffic lights on the map",
+  "autoCenterOnLaunch": "Center on my position at startup",
+  "autoCenterOnLaunchDesc": "Uses GPS automatically only after location permission has already been granted",
+  "mapTileUrlLabel": "Map tile URL",
+  "routingProviderLabel": "Routing provider",
+  "osrmProvider": "OSRM (public, no key required)",
+  "graphhopperLocalProvider": "GraphHopper (local/private)",
+  "graphhopperCloudProvider": "GraphHopper Cloud (API key)",
+  "openrouteProvider": "OpenRouteService (API key)",
+  "graphhopperServerHint": "http://localhost:8989/route",
+  "graphhopperApiKeyHint": "GraphHopper API key (optional)",
+  "verify": "Verify",
+  "graphhopperServerUrlRequired": "Enter the server URL before verifying.",
+  "successTitle": "Success",
+  "graphhopperServerReachable": "GraphHopper server reachable",
+  "errorTitle": "Error",
+  "close": "Close",
+  "infoVersion": "Version",
+  "infoProtocol": "Protocol",
+  "infoMaps": "Maps",
+  "infoRouting": "Routing",
+  "infoSource": "Source",
+  "providerOsrm": "OSRM",
+  "providerGraphhopperSelfHosted": "GraphHopper (self-hosted)",
+  "providerGraphhopperCloud": "GraphHopper (cloud)",
+  "providerOpenroute": "OpenRouteService",
+  "profileTitle": "Profile",
+  "profileVisibilityTitle": "Profile visibility",
+  "profileVisibilityDesc": "Choose whether other Roadstr users see your Nostr name, npub and picture.",
+  "profileVisibilityClear": "Show profile publicly",
+  "profileVisibilityPseudonymous": "Pseudonymous mode (recommended)",
+  "profileVisibilityPublishError": "The local choice was saved, but could not be published to Nostr yet.",
+  "nostrichLabel": "nostrich",
+  "profileHiddenNotice": "This user is using pseudonymous mode.",
+  "editSpeedLimit": "Add or update speed limit",
+  "requestSpeedLimit": "Suggest a speed limit",
+  "acceptEditRequest": "Accept suggestion",
+  "pendingEditRequests": "Pending edit suggestions",
+  "speedLimitHint": "Speed limit",
+  "speedLimitSaved": "Speed limit published",
+  "editRequestSent": "Suggestion sent to the report owner",
+  "notConnected": "Not connected",
+  "loginWithNostrTitle": "LOGIN WITH NOSTR",
+  "amberNip55Title": "Amber / NIP-55",
+  "amberLoginDescription": "Private key never leaves your device · Recommended",
+  "nsecLoginOption": "Insert nsec",
+  "nsecLoginDescription": "Private key stored locally · Less secure",
+  "connectedViaAmber": "Connected via Amber (NIP-55)",
+  "connectedViaNsec": "Connected via nsec",
+  "publicKeyLabel": "PUBLIC KEY",
+  "npubCopiedToClipboard": "npub copied to clipboard",
+  "logoutTitle": "Disconnect",
+  "logoutConfirmation": "Remove Nostr credentials from this device?",
+  "logoutButton": "Disconnect",
+  "nostrIdentityInfo": "With a Nostr identity you can publish traffic alerts, reports and points of interest in a decentralized way on the Nostr network, without central servers.",
+  "warningTitle": "Warning",
+  "nsecWarning": "You are about to rawdog your Nostr private key directly into an app. Anyone with physical or remote access to your device could read it and permanently take control of your Nostr identity.",
+  "amberSecureMethodHint": "✦  The safe method is Amber (NIP-55): the nsec never leaves the app signer vault.",
+  "nsecRiskAcknowledgment": "I understand the risk and want to continue anyway",
+  "continueButton": "Continue",
+  "amberDialogTitle": "Amber / NIP-55",
+  "amberDescription": "Amber is an Android NIP-55 compliant app signer. Your private key stays isolated inside Amber and is never shared.",
+  "requestKeyFromAmber": "Request public key from Amber",
+  "waitingForAmberResponse": "Waiting for Amber response…",
+  "enterNsecTitle": "Insert nsec",
+  "loginButton": "Login",
+  "invalidNpubTitle": "Invalid npub",
+  "invalidNsecTitle": "Invalid nsec",
+  "invalidNsecMessage": "Make sure you pasted the correct nsec.",
+  "ok": "OK",
+  "@_GPS_DIALOG": {},
+  "gpsNotActiveTitle": "GPS not active",
+  "gpsDisabledMessage": "Activate GPS in your device settings to get your location and use navigation.",
+  "openSettings": "Settings",
+  "@_CONTEXT_MENU": {},
+  "myLocation": "My location",
+  "loginToReport": "Login with Nostr (Profile section) to report events",
+  "navigateHere": "Navigate here",
+  "reportEventHere": "Report event here",
+  "@_ZAP": {},
+  "zapSendSats": "Zap ⚡ (send sats)",
+  "sendZap": "Send a Zap",
+  "chooseAmountSats": "Choose amount in satoshi (sats):",
+  "customAmount": "Custom amount…",
+  "zapSending": "Sending…",
+  "fetchingLightningAddress": "Fetching Lightning address…",
+  "noLightningAddress": "This reporter has no Lightning address",
+  "requestingInvoice": "Requesting invoice…",
+  "lnurlUnavailable": "LNURL not available",
+  "invoiceFailed": "Unable to generate invoice",
+  "openingWallet": "Opening wallet…",
+  "payingViaNwc": "Paying via NWC…",
+  "noLightningWallet": "No Lightning wallet found",
+  "zapSent": "⚡ {sats} sats sent!",
+  "@zapSent": {
+    "placeholders": {
+      "sats": {
+        "type": "int"
+      }
+    }
+  },
+  "@_ROAD_EVENT_DETAIL": {},
+  "stillThere": "Still there",
+  "notThereAnymore": "Not there anymore",
+  "loginToConfirm": "Login with Nostr to confirm or dispute",
+  "@_REPORT_SHEET": {},
+  "reportAnEvent": "Report an event",
+  "notifZapTitle": "Zap received",
+  "notifZapBody": "You received a zap of {sat} sats!",
+  "@notifZapBody": {
+    "placeholders": {
+      "sat": {
+        "type": "int"
+      }
+    }
+  },
+  "notifConfirmedTitle": "Report confirmed",
+  "notifConfirmedBody": "Your {category} report was confirmed by another driver",
+  "@notifConfirmedBody": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "notifDeniedTitle": "Report disputed",
+  "notifDeniedBody": "Someone said your {category} report is no longer there",
+  "@notifDeniedBody": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "chainedManeuver": "{first}, then {second}",
+  "@chainedManeuver": {
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "thenManeuver": "then {instruction}",
+  "@thenManeuver": {
+    "placeholders": {
+      "instruction": {
+        "type": "String"
+      }
+    }
+  },
+  "reportSpeedLimitHint": "Speed limit (optional)",
+  "reportedSpeedLimit": "Reported speed limit",
+  "speedCameraVoiceAlert": "Speed camera reported, speed limit {limit} {unit}",
+  "@speedCameraVoiceAlert": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "optionalComment": "Optional comment…",
+  "publish": "Publish",
+  "publishing": "Publishing…",
+  "reportPublished": "Report published ✓",
+  "reportQueuedOffline": "Saved — will publish once you're back online ⏳",
+  "@_PROFILE_ZAP": {},
+  "myReports": "MY REPORTS",
+  "noReportsYet": "No reports published",
+  "zapBalance": "Zap Balance",
+  "satoshiFromReports": "Satoshi received from your reports",
+  "reputationHigh": "High",
+  "reputationMedium": "Medium",
+  "reputationLow": "Low",
+  "reputationLabel": "Reputation {level}",
+  "@reputationLabel": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "reliability": "Reliability: {pct}%",
+  "@reliability": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "confirmedLabel": "Confirmed",
+  "removedLabel": "Removed",
+  "positionLabel": "Position",
+  "loadingLabel": "Loading…",
+  "@_SETTINGS_EXTRA": {},
+  "sectionWebSearch": "Web Search",
+  "sectionLightning": "Lightning",
+  "nwcLabel": "Nostr Wallet Connect (NWC)",
+  "nwcDesc": "Paste your NWC URI (Alby Hub, Mutiny, Cashu…) to pay Zaps directly from the app.",
+  "searchEngineQwantDesc": "European, privacy-first. No tracking, no ad profiles. Recommended.",
+  "searchEngineBraveDesc": "Independent index, open-source. No Google or Bing dependency. Zero profiling.",
+  "searchEngineDdgDesc": "Privacy-focused and popular. Results partially from Bing — keep that in mind.",
+  "searchEngineStartpageDesc": "Google results without handing your data to Google. A reasonable compromise.",
+  "searchEngineGoogleDesc": "Very effective. But remember: Google knows you better than your mother and sells everything to advertisers. Your call though. 🍪",
+  "@_CATEGORIES": {},
+  "categoryPolice": "Police",
+  "categoryPoliceStation": "Police Station",
+  "categorySpeedCamera": "Speed Camera",
+  "categoryTrafficJam": "Traffic Jam",
+  "categoryAccident": "Accident",
+  "categoryRoadClosure": "Road Closure",
+  "categoryConstruction": "Construction",
+  "categoryHazard": "Hazard",
+  "categoryRoadCondition": "Road Condition",
+  "categoryPothole": "Pothole",
+  "categoryFog": "Fog",
+  "categoryIce": "Ice",
+  "categoryAnimal": "Animal",
+  "categoryOther": "Other",
+  "categorySurveillanceCamera": "Flock Camera",
+  "@_AGE_LABELS": {},
+  "dateTimeLabel": "Date / time",
+  "minutesAgo": "{count} min ago",
+  "@minutesAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "{count}h ago",
+  "@hoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysAgo": "{count}d ago",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sectionFavorites": "Saved Places",
+  "addFavorite": "Add place",
+  "favoriteLabelHint": "Name (e.g. Home, Office)",
+  "favoriteAddressHint": "Address",
+  "favoriteGeocodingError": "Address not found. Try a more specific address.",
+  "trafficAlertTitle": "New traffic on route",
+  "trafficAlertBody": "{category} reported {age} on your route.\n\nDo you want to find an alternative route?",
+  "trafficContinue": "Continue",
+  "trafficRecalculate": "Recalculate route",
+  "navExitTitle": "Exit navigation?",
+  "navExitBody": "Do you want to stop navigation and return to the map?",
+  "navContinue": "Continue navigation",
+  "navExit": "Yes, exit",
+  "loadingInfo": "Loading information…",
+  "conditionsOnRoute": "Conditions on route",
+  "calculateRoute": "Calculate route",
+  "sectionNavigationVoice": "Navigation voice",
+  "voiceGuidance": "Voice guidance",
+  "voiceGuidanceDesc": "Read turn-by-turn instructions aloud during navigation",
+  "voiceUnsupportedTitle": "Voice guidance unavailable",
+  "voiceUnsupportedBody": "Your language isn't yet supported for spoken turn-by-turn directions. Navigation instructions will still appear as text on screen.",
+  "kokoroModelTitle": "Voice model (Kokoro AI)",
+  "kokoroModelStatusNotDownloaded": "Not downloaded · ~82 MB",
+  "kokoroModelStatusDownloading": "Downloading...",
+  "kokoroModelStatusReady": "Voice model ready",
+  "kokoroModelDownloadBtn": "Download",
+  "kokoroModelSupportedLangs": "Supports: Italian, English, Spanish, French, Japanese, Chinese, Portuguese, German",
+  "autoDarkMode": "Auto dark theme",
+  "autoDarkModeDesc": "Activates the dark theme at sunset and sunrise",
+  "settingsImperialUnits": "Imperial units",
+  "settingsImperialUnitsDesc": "Miles and feet instead of kilometres and metres",
+  "arrivedTitle": "🎉 You arrived!",
+  "arrivalAhead": "You will arrive at your destination",
+  "arrivalAheadLeft": "You will arrive at your destination on the left",
+  "arrivalAheadRight": "You will arrive at your destination on the right",
+  "continueForDistance": "continue straight for {distance}",
+  "@continueForDistance": {
+    "description": "Chained tail spoken when the destination is still far: the driver is told how far the road runs instead of being told they will arrive.",
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "transportModeCar": "Car",
+  "transportModeWalk": "On foot",
+  "etaArrivalLabel": "Arr. {time}",
+  "supportRoadstr": "Support Roadstr",
+  "lightningAddressCopied": "⚡ {address} copied to clipboard",
+  "disclaimerTitle": "Important notice",
+  "disclaimerAccept": "I have read and accept",
+  "disclaimerBody": "Roadstr is an experimental, open-source, community-maintained navigation app based on OpenStreetMap data and the Nostr protocol, made available for use in any country. By downloading, installing or using this app, the user unconditionally accepts all of the following terms, without limitation of territory:\n\n🚗  ROAD SAFETY FIRST\nThe driver must always keep their eyes on the road and comply with all applicable traffic laws and posted signage, which always take precedence over any instruction from the app. Never operate the device while driving; secure it in an approved, visible mount before setting off, and never divert attention from the road to interact with it while the vehicle is moving.\n\n⚠️  ASSUMPTION OF RISK — WORLDWIDE\nBy using Roadstr, in any country and under any legal system, the user knowingly and voluntarily assumes ALL risks connected with its use, including but not limited to: traffic accidents, personal injury, death, property damage, vehicle damage, fines, administrative penalties, towing, impoundment, criminal liability, or any other consequence arising directly or indirectly from reliance on the app. The user alone bears full responsibility for every driving and navigation decision.\n\n🚫  NO WARRANTY\nRoadstr is provided strictly \"AS IS\" and \"AS AVAILABLE\", without any warranty of any kind, whether express, implied, or statutory — including, without limitation, warranties of accuracy, completeness, reliability, availability, merchantability, fitness for a particular purpose, and non-infringement. Map data, routing, speed limits, speed cameras, and restricted-traffic-zone (ZTL/ZAC/LTZ) information come from open, community-maintained sources (OpenStreetMap, Overpass API) that may be incomplete, outdated, or inaccurate for any country, region, or municipality, at any time and without notice. The user is solely responsible for independently verifying, before and during travel, the legality and accessibility of any suggested route against official local signage and regulations.\n\n🗺️  ROUTING COMES FROM OPENSTREETMAP, NOT FROM ROADSTR\nRoadstr does not create or maintain any map or road data. Every route, turn, and road surface it suggests comes from OpenStreetMap, a map anyone can edit, interpreted by third-party routing engines that Roadstr does not operate. Roadstr is not responsible for a route that turns out to be illegal, closed, unpaved, unsafe, impassable, or otherwise unsuitable for the user's vehicle — including any \"avoid unpaved roads\" or similar routing preference, which is a best-effort steer by the routing engine, never a guarantee. Before following any suggested route, especially outside a city or in an unfamiliar area, the user must judge for themselves whether the road ahead can be safely driven by their vehicle, and turn back or choose another way when it cannot.\n\n📍  ACCURACY & GPS\nGPS positioning may be inaccurate or unavailable. All directions, distances, and alerts are provided for guidance only and must never be relied upon as the sole basis for a driving decision.\n\n🛡️  LIMITATION OF LIABILITY\nTo the maximum extent permitted by applicable law in any jurisdiction, the developers, contributors, and any party involved in creating or distributing Roadstr shall not be liable for any direct, indirect, incidental, consequential, special, exemplary, or punitive damages of any kind — including personal injury, death, or financial loss — arising out of or related to the use or inability to use the app, even if advised of the possibility of such damages. Where a jurisdiction does not allow some or all of this limitation, liability is limited to the smallest extent permitted by law in that jurisdiction.\n\n🤝  INDEMNIFICATION\nThe user agrees to indemnify and hold harmless the developers and contributors from any claim, damage, loss, or expense (including legal fees) arising from the user's use of the app or violation of these terms.\n\n🔒 PRIVACY AND NETWORK SERVICES\nRoadstr runs no first-party servers or analytics, but it is not an offline app. When relevant features are used, coordinates or coarse areas and the IP address are sent directly to third parties: routing providers (origin, destination and waypoints), OpenStreetMap/Nominatim/Overpass (search, reverse geocoding, POIs, restricted zones, limits and cameras), Open-Meteo (rounded coordinates), map-tile servers and Nostr relays (city-level geohash). A road report publishes its exact position, time, content and public key to Nostr and is pseudonymous, not anonymous. Favorites and parking remain local unless explicitly exported or synced.\n\n⚖️  SEVERABILITY\nIf any provision of these terms is found unenforceable in a given jurisdiction, that provision shall be limited or severed to the minimum extent necessary, and all remaining provisions shall remain in full force and effect.\n\nBy using Roadstr, anywhere in the world, the user confirms they have read, understood, and unconditionally accepted every term above, and assumes full and complete responsibility — and all risk — for the use of the application and any consequence arising from it.",
+  "readOnWikipedia": "Read on Wikipedia",
+  "openInBrowser": "Open in browser",
+  "wikipediaLoadFailed": "Wikipedia could not be loaded securely.",
+  "retry": "Retry",
+  "poiDetailsFromOsm": "Information from OpenStreetMap",
+  "poiCategory": "Category",
+  "poiOperator": "Operator",
+  "poiCuisine": "Cuisine",
+  "poiWheelchairYes": "Wheelchair accessible",
+  "poiWheelchairLimited": "Limited wheelchair access",
+  "poiWheelchairNo": "Not wheelchair accessible",
+  "poiContact": "Contact",
+  "poiAddress": "Address",
+  "poiWebsite": "Website",
+  "poiAccessPrivate": "Private access",
+  "poiAccessCustomers": "Customers only",
+  "poiAccessPermit": "Permit required",
+  "poiAccessNo": "No public access",
+  "poiAccessDestination": "Destination access only",
+  "poiLightningAccepted": "Lightning accepted",
+  "poiBitcoinAccepted": "Bitcoin accepted",
+  "poiParkingDetails": "Parking",
+  "poiParkingSurface": "Surface",
+  "poiParkingUnderground": "Underground",
+  "poiParkingMultiStorey": "Multi-storey",
+  "poiParkingStreetSide": "Street-side",
+  "poiParkingLane": "On-street",
+  "poiParkingRooftop": "Rooftop",
+  "poiFee": "Fee",
+  "poiFree": "Free",
+  "poiPaid": "Paid",
+  "poiCapacity": "Capacity",
+  "poiMaxStay": "Maximum stay",
+  "poiPrice": "Price",
+  "poiChargingDetails": "Charging",
+  "poiConnectorType2": "Type 2",
+  "poiConnectorChademo": "CHAdeMO",
+  "poiConnectorCcs": "CCS",
+  "poiDiesel": "Diesel",
+  "poiPetrol95": "Petrol 95",
+  "poiSmokingAllowed": "Smoking allowed",
+  "poiSmokingOutside": "Smoking outside",
+  "poiSmokingAreas": "Smoking areas",
+  "poiSmokeFree": "Smoke-free",
+  "poiOutdoorSeating": "Outdoor seating",
+  "poiTakeaway": "Takeaway",
+  "poiTakeawayOnly": "Takeaway only",
+  "gpsSignalLost": "GPS signal lost",
+  "poiOpenNow": "Open now",
+  "poiClosedNow": "Closed",
+  "poiOpensAt": "Opens: {when}",
+  "@poiOpensAt": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "poiClosesAt": "Closes: {when}",
+  "@poiClosesAt": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "searchOnEngine": "Search on {engine}",
+  "plannerFromHint": "From…",
+  "plannerToHint": "Destination…",
+  "departEta": "Depart {dep}  →  ETA {arr}",
+  "@etaArrivalLabel": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "@lightningAddressCopied": {
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    }
+  },
+  "@searchOnEngine": {
+    "placeholders": {
+      "engine": {
+        "type": "String"
+      }
+    }
+  },
+  "@departEta": {
+    "placeholders": {
+      "dep": {
+        "type": "String"
+      },
+      "arr": {
+        "type": "String"
+      }
+    }
+  },
+  "modeCar": "Car",
+  "modeBike": "Bike",
+  "modeWalk": "On foot",
+  "windSpeed": "wind {speed}",
+  "@windSpeed": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "durationMin": "{m} min",
+  "@durationMin": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "durationHourMin": "{h}h {m}min",
+  "@durationHourMin": {
+    "placeholders": {
+      "h": {
+        "type": "int"
+      },
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "weatherClear": "Clear",
+  "weatherPartlyCloudy": "Partly cloudy",
+  "weatherCloudy": "Cloudy",
+  "weatherFog": "Fog",
+  "weatherLightRain": "Light rain",
+  "weatherRain": "Rain",
+  "weatherSnow": "Snow",
+  "weatherShowers": "Showers",
+  "weatherThunderstorm": "Thunderstorm",
+  "ztlInsideWarning": "Restricted traffic zone",
+  "onboardingAppSubtitle": "Open-source Nostr navigation",
+  "onboardingWelcomeTitle": "Welcome",
+  "onboardingWelcomeBody": "Everything your navigation app needs — without giving up your privacy.",
+  "onboardingFeatureNav": "Turn-by-turn GPS navigation",
+  "onboardingFeatureNostr": "Nostr road events (speed cameras, hazards, traffic)",
+  "onboardingFeatureLightning": "Lightning Network tips for event reporters",
+  "onboardingFeatureVoice": "On-device AI voice guidance (Kokoro-82M)",
+  "onboardingFeaturePrivacy": "No account required — no tracking, ever",
+  "onboardingGetStarted": "Get started",
+  "onboardingNostrTitle": "Nostr Identity",
+  "onboardingNostrSubtitle": "Optional — connect to report road events, confirm alerts and earn Lightning tips.",
+  "onboardingNostrConnected": "Connected",
+  "onboardingAmberTitle": "Amber — NIP-55 (recommended)",
+  "onboardingAmberSubtitle": "Connect with the Amber signer app. Your private key never leaves Amber.",
+  "onboardingNsecTitle": "nsec key",
+  "onboardingNsecSubtitle": "Paste your private key. Stored in the Android Keystore.",
+  "onboardingNsecError": "Invalid nsec key — please check and try again.",
+  "onboardingSkip": "Skip for now",
+  "onboardingContinue": "Continue",
+  "onboardingEnterNsec": "Enter nsec key",
+  "onboardingSetupTitle": "Set up Roadstr",
+  "onboardingSetupSubtitle": "Configure location access and optional voice guidance.",
+  "onboardingLocationTitle": "Location",
+  "onboardingLocationGranted": "Location access granted",
+  "onboardingLocationRequired": "Required for GPS navigation",
+  "onboardingGrantButton": "Grant",
+  "onboardingGrapheneTitle": "GrapheneOS users",
+  "onboardingGrapheneBody": "Grant Precise location (not Approximate) while using Roadstr in:\nSettings → Apps → Roadstr → Permissions → Location\n\nRoadstr uses a foreground navigation service and does not require permanent background-location access.",
+  "onboardingVoiceTitle": "AI voice guidance (optional)",
+  "onboardingVoiceReady": "Kokoro voice model ready",
+  "onboardingVoiceDownloading": "Downloading voice model…",
+  "onboardingVoiceNotDownloaded": "Download the 82 MB Kokoro AI model for on-device voice",
+  "onboardingVoiceChecking": "Checking model status…",
+  "onboardingDownloadButton": "Download",
+  "onboardingVoiceLaterHint": "You can also download the voice model later from\nSettings → Navigation voice.",
+  "onboardingReadyTitle": "You're ready to navigate!",
+  "onboardingReadyBody": "Roadstr will now open the map.\nYou can configure everything else in Settings.",
+  "onboardingLetsGo": "Let's go!",
+  "onboardingNsecHint": "nsec1…",
+  "kokoroVoiceGenderTitle": "Voice",
+  "kokoroVoiceFemale": "Female",
+  "kokoroVoiceMale": "Male",
+  "kokoroVoiceGenderUnavailable": "Male voice not available for this language",
+  "kokoroSpeedTitle": "Speech speed",
+  "kokoroVolumeTitle": "Voice volume",
+  "onboardingFavoritesSyncNotice": "Optional: your saved favorites can sync across your devices through the Nostr relays, end-to-end encrypted (NIP-44) with your own key — relays only ever see ciphertext, and nobody but you can read the contents. Enable it anytime from Settings.",
+  "profileVisibilityOnboarding": "Roadstr always publishes the Nostr public key needed to verify a report. In pseudonymous mode, other Roadstr users see only a generic avatar and “nostrich”; in public mode, they also see your Nostr name, npub and profile picture. Your reports, locations, reputation and received zaps remain public on Nostr.",
+  "parkingSaveHere": "Save parking here",
+  "parkingLongPressConfirm": "Set this location as parking?",
+  "parkingMarkerTitle": "Parking spot",
+  "parkingNavigateHere": "Navigate to parking",
+  "parkingRemove": "Remove parking",
+  "parkingSavedSnack": "Parking spot saved",
+  "parkingRemovedSnack": "Parking spot removed",
+  "exportFavoritesTitle": "Export favorites",
+  "exportFavoritesDesc": "Save your favorite places to a JSON file you can back up or move to another device.",
+  "exportEncryptToggle": "Encrypt with a password",
+  "exportPasswordHint": "Password",
+  "exportButton": "Export",
+  "exportSuccessSnack": "Favorites exported",
+  "exportFailedSnack": "Export failed",
+  "importFavoritesTitle": "Import favorites",
+  "importPasswordPrompt": "This file is encrypted — enter the password",
+  "importSuccessSnack": "{n} favorites imported",
+  "@importSuccessSnack": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "importFailedSnack": "Import failed — check the file and password",
+  "syncFavoritesTitle": "Sync favorites",
+  "favoritesAutoSyncTitle": "Sync automatically",
+  "favoritesAutoSyncDesc": "Pushes every change immediately and pulls on startup, without needing the buttons below. Off by default: what relays can still see even through the encryption is explained above.",
+  "syncFavoritesDesc": "Publish your favorites, end-to-end encrypted, to your Nostr relays so they follow you across devices. Relays only ever see ciphertext — nobody but you can read the contents.",
+  "syncNowButton": "Push to Nostr",
+  "syncPullButton": "Pull from Nostr",
+  "syncPassphraseTitle": "Sync passphrase (optional)",
+  "syncPassphraseDesc": "Second encryption layer for synced favorites: even if your Nostr key were ever compromised, the snapshot on the relays stays unreadable without this passphrase. You'll enter it once on each new device. Leave empty to disable.",
+  "syncCustomRelayTitle": "Your own relay (optional)",
+  "syncCustomRelayDesc": "Add a relay you run or pay for, and your favourites are published there too. Public relays promise nothing about how long they keep data; your own does. Leave empty to use only the built-in relays.",
+  "syncCustomRelayInvalid": "Not a valid relay address. It must start with wss://",
+  "syncSuccessSnack": "Favorites synced",
+  "syncFailedSnack": "Sync failed",
+  "syncLastSyncLabel": "Last synced: {when}",
+  "@syncLastSyncLabel": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "syncNoIdentity": "Sign in with Nostr (Settings → Profile) to enable sync",
+  "onboardingVpnNotice": "For maximum privacy — road reports are propagated through the Nostr network — using a VPN is recommended. Mullvad, payable in Bitcoin, is the recommended choice.",
+  "trafficNormal": "Normal traffic",
+  "trafficModerate": "Moderate traffic",
+  "trafficHeavy": "Heavy traffic",
+  "zapAmountButton": "Zap {sats} sat",
+  "@zapAmountButton": {
+    "placeholders": {
+      "sats": {
+        "type": "int"
+      }
+    }
+  },
+  "avoidHighwaysAndTolls": "Avoid highways and toll roads",
+  "avoidRouteUnavailable": "No route avoiding both highways and toll roads was found.",
+  "avoidanceUnavoidableSection": "Minimizes highways/tolls · unavoidable section",
+  "avoidUnpavedRoads": "Avoid unpaved roads",
+  "avoidUnpavedRoadsDescription": "Steers routes away from tracks and dirt roads when a paved way exists. A preference, not a guarantee: map data on road surfaces is incomplete, so always judge a road's condition yourself before driving it.",
+  "nearbyTitle": "Nearby",
+  "nearbyNeedsGps": "Waiting for GPS",
+  "nearbyNothingFound": "Nothing found within 5 km",
+  "nearbyFuel": "Fuel",
+  "nearbyRestaurant": "Restaurant",
+  "nearbyHotel": "Hotel",
+  "nearbySupermarket": "Supermarket",
+  "nearbyAtm": "ATM",
+  "nearbyPharmacy": "Pharmacy",
+  "nearbyHospital": "Hospital",
+  "nearbyPolice": "Police",
+  "nearbyPostOffice": "Post office",
+  "nearbyParking": "Parking",
+  "nearbyCharging": "Charging",
+  "transportModeTransit": "Transit",
+  "transitNoServiceHere": "No public transport data for this area",
+  "transitRequestFailed": "Could not load public transport",
+  "transitRetry": "Try again",
+  "transitWalkLeg": "Walk",
+  "transitYourLocation": "Your location",
+  "transitDestination": "Destination",
+  "transitScheduledTimes": "Times come from published timetables",
+  "transitDepartures": "Departures",
+  "transitUpdatedAt": "Updated at {time}",
+  "transitNoDepartures": "No departure information is currently available",
+  "transitCancelled": "Cancelled",
+  "transitDirect": "Direct",
+  "transitTransfers": "{count} changes",
+  "@transitTransfers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "transitNavApproachStop": "Walk to the boarding stop",
+  "transitNavWaitingToBoard": "Waiting to board",
+  "transitNavOnBoard": "On board",
+  "transitNavApproachingAlight": "Get ready to get off",
+  "transitNavTransferWalk": "Walk to the connection",
+  "transitNavWaitingConnection": "Waiting for the connection",
+  "transitNavFinalWalk": "Continue to the destination on foot",
+  "transitNavArrived": "You have arrived",
+  "transitNavSuspended": "Journey guidance paused",
+  "transitNavDataUnavailable": "Live journey data is temporarily unavailable",
+  "transitNavMissed": "Trip missed — choose an alternative before replacing this journey",
+  "transitNavDirection": "Direction: {direction}",
+  "transitNavNextStop": "Next stop: {stop}",
+  "transitNavAlightAt": "Get off at: {stop}",
+  "transitNavStopsRemaining": "{count} stops remaining",
+  "transitNavExpectedAt": "Expected at {time}",
+  "transitNavPlatform": "Platform {platform}",
+  "transitNavNextLine": "Next line: {line}",
+  "transitConnectionFeasible": "Connection feasible",
+  "transitConnectionAtRisk": "Connection at risk",
+  "transitConnectionMissed": "Connection missed",
+  "transitConnectionUnknown": "Connection status unknown",
+  "transitNavBoarded": "I'm on board",
+  "transitNavAlighted": "I got off",
+  "transitNavReachedStop": "I've reached the stop",
+  "transitNavMissedAction": "I missed it",
+  "transitNavVerify": "Check journey",
+  "transitNavEnd": "End navigation",
+  "transitVoiceApproachStop": "Reach the boarding stop",
+  "transitVoicePrepareBoard": "Prepare to board",
+  "transitVoiceTakeLine": "Take line {line}",
+  "transitVoiceAlight": "Get off at the next stop, {stop}",
+  "transitVoiceConnection": "Prepare for the connection",
+  "transitVoiceContinueWalk": "Continue on foot",
+  "transitVoiceArrived": "You have arrived",
+  "savedTransitTitle": "Saved transit journeys",
+  "savedTransitEmpty": "No saved transit journey",
+  "savedTransitSave": "Save journey",
+  "savedTransitOriginal": "Original snapshot",
+  "savedTransitUpdated": "Updated journey",
+  "savedTransitNeedsVerification": "Needs verification",
+  "savedTransitUnavailable": "No updated journey is available",
+  "savedTransitOfflineWarning": "Offline snapshot — times may no longer be valid",
+  "savedTransitVerify": "Verify",
+  "savedTransitView": "View",
+  "savedTransitDelete": "Delete",
+  "savedTransitDifferences": "Changes: {count}",
+  "savedTransitOpenList": "Transit journeys",
+  "transitLines": "Lines",
+  "savedTransitLegChange": "Leg {number} · {change}",
+  "savedTransitDelayChanged": "Time changed: {before} → {after}",
+  "savedTransitPlatformChanged": "Platform changed: {before} → {after}",
+  "savedTransitTripChanged": "Service changed",
+  "savedTransitStopsChanged": "Stops changed",
+  "savedTransitCancellationChanged": "Cancellation status changed",
+  "savedTransitGeometryChanged": "Route geometry changed",
+  "savedTransitIdentityUncertain": "The provider could not confirm that this is the same service",
+  "transitPrivacyNotice": "Transit searches, journey planning and live checks send the query, coordinates and travel time to Transitous or Entur. Their servers also receive your IP address.",
+  "ztlNearRouteWarning": "Caution: {street} is a limited traffic zone",
+  "themeModernNostr": "Modern · Nostr Violet",
+  "themeModernBitcoin": "Modern · Bitcoin Orange",
+  "@ztlNearRouteWarning": {
+    "placeholders": {
+      "street": {
+        "type": "String"
+      }
+    }
+  },
+  "themeModernDarkNostr": "Modern Dark · Nostr Violet",
+  "themeModernDarkBitcoin": "Modern Dark · Bitcoin Orange",
+  "plannerAddStop": "Add stop",
+  "plannerStopHint": "Stop along the way",
+  "plannerStopsFull": "No more stops can be added",
+  "plannerStopAdded": "Stop added: {place}",
+  "@plannerStopAdded": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from lib/l10n/app_cs.arb. Do not edit. -->
+<resources>
+    <string name="native_home_notifications">Oznámení</string>
+    <string name="native_home_profile">Profil</string>
+    <string name="native_home_menu">Nabídka</string>
+    <string name="native_home_ready">Připraveni vyrazit?</string>
+    <string name="native_home_navigate">Navigovat</string>
+    <string name="native_home_parking">Parkování</string>
+    <string name="native_home_activity">Aktivita</string>
+    <string name="native_home_events">Události</string>
+    <string name="native_home_saved_places">Uložená místa</string>
+    <string name="native_home_my_location">Moje poloha</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from lib/l10n/app_bg.arb. Do not edit. -->
+<resources>
+    <string name="native_home_notifications">Известия</string>
+    <string name="native_home_profile">Профил</string>
+    <string name="native_home_menu">Меню</string>
+    <string name="native_home_ready">Готови ли сте за път?</string>
+    <string name="native_home_navigate">Навигация</string>
+    <string name="native_home_parking">Паркинг</string>
+    <string name="native_home_activity">Активност</string>
+    <string name="native_home_events">Събития</string>
+    <string name="native_home_saved_places">Запазени места</string>
+    <string name="native_home_my_location">Моето местоположение</string>
+</resources>

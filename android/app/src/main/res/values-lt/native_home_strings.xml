@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from lib/l10n/app_lt.arb. Do not edit. -->
+<resources>
+    <string name="native_home_notifications">Pranešimai</string>
+    <string name="native_home_profile">Profilis</string>
+    <string name="native_home_menu">Meniu</string>
+    <string name="native_home_ready">Pasiruošę vykti?</string>
+    <string name="native_home_navigate">Naviguoti</string>
+    <string name="native_home_parking">Stovėjimo aikštelė</string>
+    <string name="native_home_activity">Veikla</string>
+    <string name="native_home_events">Įvykiai</string>
+    <string name="native_home_saved_places">Išsaugotos vietos</string>
+    <string name="native_home_my_location">Mano vieta</string>
+</resources>

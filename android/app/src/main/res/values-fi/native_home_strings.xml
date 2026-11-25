@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from lib/l10n/app_fi.arb. Do not edit. -->
+<resources>
+    <string name="native_home_notifications">Ilmoitukset</string>
+    <string name="native_home_profile">Profiili</string>
+    <string name="native_home_menu">Valikko</string>
+    <string name="native_home_ready">Valmiina lähtöön?</string>
+    <string name="native_home_navigate">Navigoi</string>
+    <string name="native_home_parking">Pysäköinti</string>
+    <string name="native_home_activity">Toiminta</string>
+    <string name="native_home_events">Tapahtumat</string>
+    <string name="native_home_saved_places">Tallennetut paikat</string>
+    <string name="native_home_my_location">Sijaintini</string>
+</resources>

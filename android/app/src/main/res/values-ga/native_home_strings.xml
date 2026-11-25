@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from lib/l10n/app_ga.arb. Do not edit. -->
+<resources>
+    <string name="native_home_notifications">Fógraí</string>
+    <string name="native_home_profile">Próifíl</string>
+    <string name="native_home_menu">Roghchlár</string>
+    <string name="native_home_ready">Réidh le himeacht?</string>
+    <string name="native_home_navigate">Nasclean</string>
+    <string name="native_home_parking">Páirceáil</string>
+    <string name="native_home_activity">Gníomhaíocht</string>
+    <string name="native_home_events">Imeachtaí</string>
+    <string name="native_home_saved_places">Áiteanna sábháilte</string>
+    <string name="native_home_my_location">Mo shuíomh</string>
+</resources>
