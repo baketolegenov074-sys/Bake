@@ -545,6 +545,39 @@ jobs:
           channel: stable
           cache: true
 
+      - name: Generate Passenger PWA and iOS icons
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m pip install --quiet Pillow
+          mkdir -p apps/passenger/web/icons
+          python3 - <<'PY'
+          from pathlib import Path
+          from PIL import Image, ImageOps
+
+          source = Path("apps/passenger_icon.png")
+          if not source.is_file():
+              raise SystemExit("Approved passenger icon is missing: apps/passenger_icon.png")
+          image = Image.open(source).convert("RGBA")
+          bounds = image.getchannel("A").getbbox()
+          if bounds:
+              image = image.crop(bounds)
+          targets = {
+              "apps/passenger/web/icons/Icon-192.png": 192,
+              "apps/passenger/web/icons/Icon-512.png": 512,
+              "apps/passenger/web/icons/apple-touch-icon.png": 180,
+              "apps/passenger/web/icons/favicon-32.png": 32,
+          }
+          for filename, size in targets.items():
+              target = Path(filename)
+              target.parent.mkdir(parents=True, exist_ok=True)
+              ImageOps.fit(
+                  image, (size, size),
+                  method=Image.Resampling.LANCZOS,
+                  centering=(0.5, 0.5),
+              ).save(target, format="PNG", optimize=True)
+              print(f"Created {filename} ({size}x{size})")
+
       - name: Build Passenger PWA
         working-directory: apps/passenger
         run: |
