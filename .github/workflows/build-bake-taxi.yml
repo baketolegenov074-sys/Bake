@@ -620,6 +620,9 @@ jobs:
           PAGES_DIR="$GITHUB_WORKSPACE/public-pages"
           find "$PAGES_DIR" -mindepth 1 -maxdepth 1 ! -name .git ! -name owner -exec rm -rf {} +
           cp -a apps/passenger/build/web/. "$PAGES_DIR/"
+          # Preserve the public legal documents alongside the generated passenger PWA.
+          cp privacy.html "$PAGES_DIR/privacy.html"
+          cp terms.html "$PAGES_DIR/terms.html"
           rm -rf "$PAGES_DIR/owner"
           mkdir -p "$PAGES_DIR/owner"
           cp -a apps/owner_admin/build/web/. "$PAGES_DIR/owner/"
