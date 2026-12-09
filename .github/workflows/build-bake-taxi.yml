@@ -604,6 +604,14 @@ jobs:
           test -s apps/owner_admin/build/web/flutter_bootstrap.js
           grep -q 'base href="/owner/"' apps/owner_admin/build/web/index.html
 
+      - name: Checkout legal documents from Bake main
+        uses: actions/checkout@v4
+        with:
+          repository: baketolegenov074-sys/Bake
+          ref: main
+          path: legal-source
+          token: ${{ github.token }}
+
       - name: Checkout public Bake gh-pages
         uses: actions/checkout@v4
         with:
@@ -613,7 +621,7 @@ jobs:
           token: ${{ github.token }}
           persist-credentials: true
 
-      - name: Publish passenger root and OwnerAdmin /owner/
+      - name: Publish passenger root, legal pages and OwnerAdmin /owner/
         shell: bash
         run: |
           set -euo pipefail
@@ -623,6 +631,8 @@ jobs:
           # Preserve the public legal documents alongside the generated passenger PWA.
           cp privacy.html "$PAGES_DIR/privacy.html"
           cp terms.html "$PAGES_DIR/terms.html"
+          cp legal-source/docs/driver-offer.html "$PAGES_DIR/driver-offer.html"
+          cp legal-source/docs/driver-privacy.html "$PAGES_DIR/driver-privacy.html"
           rm -rf "$PAGES_DIR/owner"
           mkdir -p "$PAGES_DIR/owner"
           cp -a apps/owner_admin/build/web/. "$PAGES_DIR/owner/"
