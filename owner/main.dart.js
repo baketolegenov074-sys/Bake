@@ -47914,7 +47914,7 @@ break}n=B.c.cn(p.at.a.a)
 n=n.length!==0?n:"https://baketolegenov074-sys.github.io/Bake/"
 m=B.c.cn(p.ay.a.a)
 s=4
-return A.j(A.hk(new A.aFI(n,m.length!==0?m:"https://github.com/baketolegenov074-sys/Bake/releases/latest/download/DriverTaxi.apk"),o,t.H),$async$vH)
+return A.j(A.hk(new A.aFI(n,m.length!==0?m:"https://github.com/baketolegenov074-sys/Bake-Taxi/releases/latest/download/DriverTaxi.apk"),o,t.H),$async$vH)
 case 4:case 1:return A.q(q,r)}})
 return A.r($async$vH,r)},
 rf(a,b){return this.a5V(a,b)},
