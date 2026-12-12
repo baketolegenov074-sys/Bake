@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BAKE Почта — отслеживание</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;background:#f4f6f8;color:#172b3a;margin:0;padding:24px}
+main{max-width:680px;margin:auto;background:white;border-radius:18px;padding:22px;box-shadow:0 4px 22px #0001}
+h1{margin-top:0}input,button{font:inherit;padding:12px;border-radius:10px}input{width:100%;box-sizing:border-box;border:1px solid #ccd3dc;margin:8px 0}
+button{border:0;background:#ffd02e;font-weight:800;width:100%;margin-top:8px}.muted{color:#667085}.status{font-weight:800;margin-top:18px}
+iframe{width:100%;height:300px;border:0;border-radius:12px;margin-top:14px}
+</style>
+</head>
+<body><main>
+<h1>BAKE Почта</h1>
+<p class="muted">Отслеживание междугородней посылки по трек-коду. BAKE Почта — информационный сервис, соединяющий отправителей с независимыми водителями-перевозчиками.</p>
+<form id="form"><label for="code">Трек-код</label><input id="code" maxlength="7" placeholder="BK-123A" required><button>Отследить</button></form>
+<div id="result" aria-live="polite"></div>
+<div id="support" class="muted" style="margin-top:18px">Загрузка контакта оператора…</div>
+</main>
+<script>
+const endpoint='https://cnyshqvdonqhkkcqgucf.supabase.co/rest/v1/rpc/bake_post_track_v2';
+const apiKey='sb_publishable_E3GcVNj3AdFcfsKtMb1Bog_m1ZMrgpZ';
+fetch('https://cnyshqvdonqhkkcqgucf.supabase.co/rest/v1/rpc/taxi_public_support_contacts',{method:'POST',headers:{'Content-Type':'application/json','apikey':apiKey},body:'{}'}).then(r=>r.ok?r.json():null).then(c=>{const phone=(c&&c.support_whatsapp||'').replace(/[^0-9]/g,'');const el=document.getElementById('support');if(phone){const a=document.createElement('a');a.href='https://wa.me/'+phone+'?text='+encodeURIComponent('Здравствуйте. Хочу отправить посылку через BAKE Почта.');a.textContent='Оформить отправку в WhatsApp';el.replaceChildren(a);}else{el.textContent='Контакт WhatsApp оператора пока не настроен.';}}).catch(()=>{document.getElementById('support').textContent='Контакт оператора недоступен.';});
+let timer=null,lastCode='';
+const labels={accepted_at_pvz:'Принята на складе',assigned_to_driver:'Назначен водитель',in_transit:'В пути',delivered:'Доставлена',returned:'Возврат на склад',cancelled:'Отменена'};
+async function lookup(code){
+ const r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json','apikey':apiKey},body:JSON.stringify({p_tracking_code:code})});
+ if(!r.ok)throw new Error('Сервис отслеживания временно недоступен');
+ const rows=await r.json();if(!rows.length)throw new Error('Посылка не найдена');
+ const p=rows[0];const box=document.getElementById('result');box.replaceChildren();
+ const status=document.createElement('div');status.className='status';status.textContent=labels[p.status]||p.status;
+ const tracking=document.createElement('p');const strong=document.createElement('b');strong.textContent=p.tracking_code;tracking.append(strong);
+ const route=document.createElement('p');route.textContent=p.origin_city+' → '+p.destination_city;
+ box.append(status,tracking,route);
+ if(p.accepted_photo_url){const title=document.createElement('p');title.textContent='Фото приёма на складе';const img=document.createElement('img');img.src=p.accepted_photo_url;img.alt='Фото посылки при приёме';img.loading='lazy';img.style='max-width:100%;max-height:220px;border-radius:12px';box.append(title,img);}
+ if(p.delivered_photo_url){const title=document.createElement('p');title.textContent='Фото вручения';const img=document.createElement('img');img.src=p.delivered_photo_url;img.alt='Фото вручения посылки';img.loading='lazy';img.style='max-width:100%;max-height:220px;border-radius:12px';box.append(title,img);}
+ 
+ if(p.latitude!=null&&p.longitude!=null){
+  const lat=Number(p.latitude),lon=Number(p.longitude);
+  const frame=document.createElement('iframe');frame.title='Положение автомобиля';
+  frame.src='https://www.openstreetmap.org/export/embed.html?bbox='+(lon-.025)+'%2C'+(lat-.015)+'%2C'+(lon+.025)+'%2C'+(lat+.015)+'&layer=mapnik&marker='+lat+'%2C'+lon;
+  const updated=document.createElement('p');updated.className='muted';updated.textContent='Последнее обновление GPS: '+(p.location_updated_at||'—');
+  box.append(frame,updated);
+ }
+ if(p.status==='in_transit'){clearTimeout(timer);timer=setTimeout(()=>lookup(code).catch(showError),10000);}
+}
+function showError(e){document.getElementById('result').textContent=e.message||String(e);}
+document.getElementById('form').addEventListener('submit',e=>{
+ e.preventDefault();const code=document.getElementById('code').value.trim().toUpperCase();
+ if(!/^BK-[2-9A-HJ-NP-Z]{4}$/.test(code)){showError(new Error('Формат кода: BK-XXXX'));return;}
+ clearTimeout(timer);lastCode=code;lookup(code).catch(showError);
+});
+const params=new URLSearchParams(location.search);if(params.get('code')){document.getElementById('code').value=params.get('code');document.getElementById('form').requestSubmit();}
+</script></body></html>
