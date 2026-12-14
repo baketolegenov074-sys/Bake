@@ -3,7 +3,7 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"flutter_bootstrap.js": "942440014b148de81be40ea63900673c",
+const RESOURCES = {"flutter_bootstrap.js": "715097f5e2a1bd30e0a21180baca2070",
 "canvaskit/skwasm.js.symbols": "0088242d10d7e7d6d2649d1fe1bda7c1",
 "canvaskit/canvaskit.js": "140ccb7d34d0a55065fbd422b843add6",
 "canvaskit/skwasm_heavy.wasm": "8034ad26ba2485dab2fd49bdd786837b",
@@ -22,7 +22,7 @@ const RESOURCES = {"flutter_bootstrap.js": "942440014b148de81be40ea63900673c",
 "assets/AssetManifest.bin": "028cdb9d815cee3bf5762aedd42eeae8",
 "assets/AssetManifest.json": "af236ac12b2f46aec036331dff11b999",
 "assets/AssetManifest.bin.json": "23d5ab055984af9152000a8085800921",
-"assets/fonts/MaterialIcons-Regular.otf": "4e2f443158906a9ef13b92c02a8b43b6",
+"assets/fonts/MaterialIcons-Regular.otf": "12bfec54f3bc6eb8250ef6c57861885c",
 "assets/packages/flutter_map/lib/assets/flutter_map_logo.png": "208d63cc917af9713fc9572bd5c09362",
 "assets/FontManifest.json": "7b2a36307916a9721811788013e65289",
 "index.html": "5f114cbada9ac134aaf19166028f76fa",
@@ -34,7 +34,7 @@ const RESOURCES = {"flutter_bootstrap.js": "942440014b148de81be40ea63900673c",
 "icons/Icon-192.png": "ac9a721a12bbc803b44f645561ecb1e1",
 "icons/Icon-maskable-192.png": "c457ef57daa1d16f64b27b786ec2ea3c",
 "version.json": "bd43fdf690550e3f130f03a93018e4da",
-"main.dart.js": "9a6121ea303d9cdca9dfbfdeb1ab5a99"};
+"main.dart.js": "231c08703d8c2d8e4f25206c1b81b196"};
 // The application shell files that are downloaded before a service worker can
 // start.
 const CORE = ["main.dart.js",
