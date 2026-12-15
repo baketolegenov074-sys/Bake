@@ -5335,6 +5335,55 @@ class _MaplibreMapScreenState extends State<MaplibreMapScreen>
                 ],
               ]),
             ),
+          // BAKE Maps brand mark — deliberately compact so it never obscures map content.
+          Positioned(
+            top: MediaQuery.of(context).padding.top + 12,
+            right: 12,
+            child: IgnorePointer(
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 7),
+                decoration: BoxDecoration(
+                  color: const Color(0xE6161A20),
+                  borderRadius: BorderRadius.circular(12),
+                  border: Border.all(
+                    color: const Color(0xFFFFC928).withValues(alpha: 0.72),
+                    width: 1,
+                  ),
+                  boxShadow: [
+                    BoxShadow(
+                      color: Colors.black.withValues(alpha: 0.18),
+                      blurRadius: 8,
+                      offset: const Offset(0, 2),
+                    ),
+                  ],
+                ),
+                child: RichText(
+                  text: const TextSpan(
+                    children: [
+                      TextSpan(
+                        text: 'BAKE',
+                        style: TextStyle(
+                          color: Color(0xFFFFC928),
+                          fontSize: 13,
+                          fontWeight: FontWeight.w900,
+                          letterSpacing: 1.1,
+                        ),
+                      ),
+                      TextSpan(
+                        text: ' MAPS',
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontSize: 11,
+                          fontWeight: FontWeight.w700,
+                          letterSpacing: 0.7,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ),
           // ── BOTTOM BAR (notifications / profile / settings) ─────────────────
           // Same widget MapScreen shows when nothing else claims the bottom —
           // idle, no search, no route.
