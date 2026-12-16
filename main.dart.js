@@ -54207,7 +54207,7 @@ $1(a){return a.length!==0},
 $S:9}
 A.aPJ.prototype={
 $1(a){var s=this.a,r=a.a
-return s.F9(r[1])<=250&&J.xc(r[0],new A.aPI(s,this.b))},
+return s.F9(r[1])<=35&&J.xc(r[0],new A.aPI(s,this.b))},
 $S:593}
 A.aPI.prototype={
 $1(a){var s=this.a.a0J(a),r=this.b
@@ -54238,7 +54238,7 @@ g=A.cI(i.h(j,1))
 i=!0
 if(isFinite(g))if(isFinite(h))if(!(g<-90))if(!(g>90))if(!(h<-180))if(!(h>180)){i=n.aq
 if(i==null)i=B.ea
-i=!(B.i8.Bh(B.l4,i,new A.aQ(g,h))<=250)}if(i)continue
+i=!(B.i8.Bh(B.l4,i,new A.aQ(g,h))<=35)}if(i)continue
 i=k.h(0,"street")
 f=i==null?a6:J.T(i)
 if(f==null)f=""
@@ -54291,7 +54291,7 @@ h=A.eD(j==null?"":j)
 j=!0
 if(i!=null)if(h!=null)if(isFinite(i))if(isFinite(h))if(!(i<-90))if(!(i>90))if(!(h<-180))if(!(h>180)){j=o.aq
 if(j==null)j=B.ea
-j=!(B.i8.Bh(B.l4,j,new A.aQ(i,h))<=250)}if(j)continue
+j=!(B.i8.Bh(B.l4,j,new A.aQ(i,h))<=35)}if(j)continue
 g=p.b(k.h(l,"address"))?p.a(k.h(l,"address")):A.v(r,q)
 j=k.h(l,"name")
 f=j==null?a3:B.c.S(J.T(j))
@@ -54467,7 +54467,7 @@ A.aPP.prototype={
 $1(a){return a},
 $S:147}
 A.aPQ.prototype={
-$1(a){return this.a.F9(a.b)<=250},
+$1(a){return this.a.F9(a.b)<=35},
 $S:576}
 A.aQ5.prototype={
 $0(){return this.a.aq=this.b},
